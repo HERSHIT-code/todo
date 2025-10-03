@@ -1,0 +1,18 @@
+{
+    "notes": "Notes",
+    "allNotes": "All Notes",
+    "grid": "Grid",
+    "list": "List",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "back": "back",
+    "modalText1": "Add note",
+    "modalText2": "Edit note",
+    "modalText3": "Delete note",
+    "search": "Search...",
+    "edited": "edited",
+    "editNote": "Note was edited",
+    "addNote": "Note was added",
+    "warn": "Write at least 3 symbols"
+}
